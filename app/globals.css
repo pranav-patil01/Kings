@@ -1,0 +1,65 @@
+/* ============================================================
+   KINGS SPARK — Global Styles  |  Light Blue & White Theme
+   ============================================================ */
+
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;800&family=DM+Sans:wght@400;500;600;700&display=swap');
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+:root {
+  --sky-50:   #f0f9ff;
+  --sky-100:  #e0f2fe;
+  --sky-200:  #bae6fd;
+  --sky-300:  #7dd3fc;
+  --sky-400:  #38bdf8;
+  --sky-500:  #0ea5e9;
+  --sky-600:  #0284c7;
+  --sky-700:  #0369a1;
+  --sky-800:  #075985;
+  --sky-900:  #0c4a6e;
+
+  --primary:       #0ea5e9;
+  --primary-dark:  #0284c7;
+  --primary-light: #bae6fd;
+  --accent:        #f59e0b;
+
+  --bg:           #f8fbff;
+  --surface:      #ffffff;
+  --surface-2:    #f0f9ff;
+  --border:       #bae6fd;
+  --border-light: #e0f2fe;
+
+  --text:    #0c1a2e;
+  --text-2:  #334155;
+  --text-3:  #64748b;
+  --text-inv:#ffffff;
+
+  --r-sm:   6px;  --r-md: 12px; --r-lg: 18px;
+  --r-xl:   24px; --r-full: 999px;
+
+  --shadow-sm: 0 1px 3px rgba(14,165,233,.1), 0 1px 2px rgba(0,0,0,.04);
+  --shadow-md: 0 4px 16px rgba(14,165,233,.12), 0 2px 8px rgba(0,0,0,.06);
+  --shadow-lg: 0 12px 32px rgba(14,165,233,.15), 0 4px 16px rgba(0,0,0,.08);
+
+  --font-display: 'Playfair Display', Georgia, serif;
+  --font-body:    'DM Sans', system-ui, sans-serif;
+  --ease: cubic-bezier(0.4, 0, 0.2, 1);
+  --dur: 180ms;
+}
+
+html { scroll-behavior: smooth; }
+body { font-family: var(--font-body); background: var(--bg); color: var(--text); line-height: 1.6; -webkit-font-smoothing: antialiased; }
+*, *::before, *::after { box-sizing: border-box; }
+img { display: block; max-width: 100%; }
+button { cursor: pointer; font-family: inherit; border: none; background: none; }
+input, select, textarea { font-family: inherit; }
+a { color: inherit; text-decoration: none; }
+
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: var(--sky-100); }
+::-webkit-scrollbar-thumb { background: var(--sky-300); border-radius: 999px; }
+
+@keyframes fadeInUp { from { opacity:0; transform:translateY(16px); } to { opacity:1; transform:translateY(0); } }
+@keyframes fadeIn   { from { opacity:0; } to { opacity:1; } }
+@keyframes scaleIn  { from { opacity:0; transform:scale(.95); } to { opacity:1; transform:scale(1); } }
+@keyframes spin     { to { transform:rotate(360deg); } }

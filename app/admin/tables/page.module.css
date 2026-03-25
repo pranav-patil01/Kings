@@ -1,0 +1,52 @@
+.page { max-width: 1100px; }
+.pageHeader { display: flex; align-items: flex-start; justify-content: space-between; margin-bottom: 24px; }
+.pageTitle { font-family: var(--font-display); font-size: 26px; font-weight: 800; }
+.pageSub { font-size: 13px; color: var(--text-3); margin-top: 4px; }
+.refreshBtn { padding: 8px 18px; border-radius: var(--r-full); background: var(--sky-100); color: var(--sky-700); font-size: 13px; font-weight: 600; border: 1px solid var(--sky-200); transition: background var(--dur); }
+.refreshBtn:hover { background: var(--sky-200); }
+
+.summaryRow { display: flex; gap: 14px; margin-bottom: 24px; flex-wrap: wrap; }
+.summaryCard {
+  flex: 1; min-width: 120px;
+  background: var(--surface); border-radius: var(--r-lg); border: 1px solid var(--border-light);
+  padding: 16px 20px; display: flex; flex-direction: column; gap: 4px;
+  box-shadow: var(--shadow-sm); border-top: 3px solid var(--c);
+}
+.summaryNum { font-family: var(--font-display); font-size: 30px; font-weight: 800; color: var(--c); }
+.summaryLabel { font-size: 13px; color: var(--text-3); font-weight: 500; }
+
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 16px; }
+.tableCard {
+  background: var(--surface); border-radius: var(--r-xl); border: 2px solid var(--border-light);
+  padding: 18px; display: flex; flex-direction: column; gap: 14px;
+  box-shadow: var(--shadow-sm); transition: transform var(--dur), box-shadow var(--dur);
+}
+.tableCard:hover { transform: translateY(-2px); box-shadow: var(--shadow-md); }
+.cardAvailable { border-color: var(--sky-200); }
+.cardOccupied  { border-color: #fecaca; }
+
+.tableCardHeader { display: flex; align-items: center; justify-content: space-between; }
+.tableNum { display: flex; align-items: center; gap: 8px; }
+.tableIcon { font-size: 20px; }
+.tableLabel { font-family: var(--font-display); font-size: 18px; font-weight: 700; }
+.statusPill { font-size: 12px; font-weight: 600; padding: 4px 12px; border-radius: var(--r-full); }
+.pillAvailable { background: #dcfce7; color: #16a34a; }
+.pillOccupied  { background: #fee2e2; color: #dc2626; }
+
+.orderInfo { background: var(--sky-50); border-radius: var(--r-md); padding: 12px; display: flex; flex-direction: column; gap: 7px; }
+.orderRow { display: flex; align-items: center; justify-content: space-between; }
+.orderKey { font-size: 12px; color: var(--text-3); font-weight: 500; }
+.orderVal { font-size: 13px; font-weight: 600; color: var(--text); }
+.orderStatusChip { font-size: 11px; font-weight: 600; padding: 3px 10px; border-radius: var(--r-full); text-transform: capitalize; }
+.orderAmt { font-size: 14px; font-weight: 700; color: var(--sky-700); }
+
+.emptyTable { text-align: center; color: var(--text-3); font-size: 13px; padding: 12px; background: var(--sky-50); border-radius: var(--r-md); }
+
+.clearBtn {
+  width: 100%; padding: 10px; border-radius: var(--r-full);
+  background: var(--sky-100); color: var(--sky-700);
+  font-size: 13px; font-weight: 600;
+  border: 1px solid var(--sky-300);
+  transition: all var(--dur);
+}
+.clearBtn:hover { background: var(--sky-200); }

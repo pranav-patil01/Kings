@@ -1,0 +1,26 @@
+.bar {
+  position: fixed; bottom: 16px; left: 50%; transform: translateX(-50%);
+  z-index: 99; width: calc(100% - 32px); max-width: 500px;
+  background: linear-gradient(135deg, var(--sky-700), var(--sky-900));
+  border-radius: var(--r-xl); padding: 14px 20px;
+  display: flex; align-items: center; justify-content: space-between;
+  box-shadow: 0 8px 32px rgba(14,165,233,.4);
+  animation: fadeInUp 300ms var(--ease) both;
+}
+.info { display: flex; align-items: center; gap: 10px; }
+.badge {
+  width: 28px; height: 28px; border-radius: 50%;
+  background: var(--accent); color: #fff;
+  font-size: 13px; font-weight: 700;
+  display: flex; align-items: center; justify-content: center;
+}
+.label { color: var(--sky-100); font-size: 14px; font-weight: 500; }
+.right { display: flex; align-items: center; gap: 14px; }
+.total { color: #fff; font-size: 17px; font-weight: 700; }
+.btn {
+  padding: 8px 18px; border-radius: var(--r-full);
+  background: #fff; color: var(--sky-800);
+  font-size: 13px; font-weight: 700;
+  transition: all var(--dur) var(--ease);
+}
+.btn:hover { background: var(--sky-100); transform: scale(1.03); }
